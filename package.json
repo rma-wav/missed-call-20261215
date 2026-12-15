@@ -1,0 +1,1 @@
+{"description":"One-line excuse for missing a 9 AM call, chosen by candidate scoring and a pairwise tournament.","license":"MIT","name":"missed-call-20261215","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
